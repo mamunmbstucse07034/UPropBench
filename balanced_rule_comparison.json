@@ -1,0 +1,232 @@
+{
+  "product": {
+    "original": {
+      "L": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 7.5,
+        "tighter_band_pct": 0.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 18.0,
+        "original_band_pct": 62.5,
+        "tighter_band_pct": 27.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 7.5,
+        "tighter_band_pct": 0.0
+      }
+    },
+    "balanced": {
+      "L": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 8.0,
+        "tighter_band_pct": 0.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      }
+    }
+  },
+  "quotient": {
+    "original": {
+      "L": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 11.5,
+        "tighter_band_pct": 0.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 21.0,
+        "original_band_pct": 67.0,
+        "tighter_band_pct": 32.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 11.5,
+        "tighter_band_pct": 0.0
+      }
+    },
+    "balanced": {
+      "L": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 10.5,
+        "tighter_band_pct": 0.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      }
+    }
+  },
+  "power2": {
+    "original": {
+      "L": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      }
+    },
+    "balanced": {
+      "L": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 100.0,
+        "original_band_pct": 100.0,
+        "tighter_band_pct": 100.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      }
+    }
+  },
+  "sum": {
+    "original": {
+      "L": {
+        "within_log_tolerance_pct": 6.5,
+        "original_band_pct": 41.0,
+        "tighter_band_pct": 14.5
+      },
+      "M": {
+        "within_log_tolerance_pct": 48.5,
+        "original_band_pct": 80.5,
+        "tighter_band_pct": 57.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 1.5,
+        "tighter_band_pct": 0.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      }
+    },
+    "balanced": {
+      "L": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 6.5,
+        "tighter_band_pct": 0.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      }
+    }
+  },
+  "composite": {
+    "original": {
+      "L": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 1.5,
+        "tighter_band_pct": 0.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 20.0,
+        "original_band_pct": 65.5,
+        "tighter_band_pct": 30.5
+      },
+      "Q": {
+        "within_log_tolerance_pct": 4.0,
+        "original_band_pct": 21.0,
+        "tighter_band_pct": 6.5
+      },
+      "S": {
+        "within_log_tolerance_pct": 26.0,
+        "original_band_pct": 67.0,
+        "tighter_band_pct": 37.0
+      }
+    },
+    "balanced": {
+      "L": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "M": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      },
+      "Q": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 99.0,
+        "tighter_band_pct": 13.5
+      },
+      "S": {
+        "within_log_tolerance_pct": 0.0,
+        "original_band_pct": 0.0,
+        "tighter_band_pct": 0.0
+      }
+    }
+  }
+}

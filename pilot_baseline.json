@@ -1,0 +1,20 @@
+[
+  {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "n": 80,
+    "strict_valid_n": 56,
+    "strict_adequate_n": 43,
+    "unit_aware_adequate_n": 63,
+    "unit_recovered_n": 24,
+    "median_strict_ratio": 0.9904654736078649
+  },
+  {
+    "model": "gpt-5.4-2026-03-05",
+    "n": 80,
+    "strict_valid_n": 79,
+    "strict_adequate_n": 68,
+    "unit_aware_adequate_n": 69,
+    "unit_recovered_n": 1,
+    "median_strict_ratio": 0.9990748252483943
+  }
+]

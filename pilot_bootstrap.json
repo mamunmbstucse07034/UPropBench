@@ -1,0 +1,50 @@
+{
+  "seed": 2029,
+  "replicates": 10000,
+  "task_count": 40,
+  "method": "Paired task bootstrap stratified by formula family",
+  "contrasts": [
+    {
+      "contrast": "Strict | mini: method minus neutral",
+      "estimate_pp": -2.5,
+      "lower_95_pp": -17.5,
+      "upper_95_pp": 12.5
+    },
+    {
+      "contrast": "Strict | full: method minus neutral",
+      "estimate_pp": 10.0,
+      "lower_95_pp": 0.0,
+      "upper_95_pp": 20.0
+    },
+    {
+      "contrast": "Strict | pooled: full minus mini",
+      "estimate_pp": 31.25,
+      "lower_95_pp": 21.25,
+      "upper_95_pp": 41.25
+    },
+    {
+      "contrast": "Unit-aware | mini: method minus neutral",
+      "estimate_pp": -2.5,
+      "lower_95_pp": -15.0,
+      "upper_95_pp": 10.0
+    },
+    {
+      "contrast": "Unit-aware | full: method minus neutral",
+      "estimate_pp": 12.5,
+      "lower_95_pp": 5.0,
+      "upper_95_pp": 22.5
+    },
+    {
+      "contrast": "Unit-aware | pooled: full minus mini",
+      "estimate_pp": 7.5,
+      "lower_95_pp": -1.25,
+      "upper_95_pp": 17.5
+    },
+    {
+      "contrast": "Reduction in pooled gap | strict minus unit-aware",
+      "estimate_pp": 23.75,
+      "lower_95_pp": 18.75,
+      "upper_95_pp": 30.0
+    }
+  ]
+}

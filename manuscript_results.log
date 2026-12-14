@@ -1,0 +1,24 @@
+TABLE 1 | Generator verification
+product: max MC deviation 0.265%; overlap {'L': 0.0, 'M': 18.0, 'Q': 100.0, 'S': 0.0}; adequacy {'L': 7.5, 'M': 62.5, 'Q': 100.0, 'S': 7.5}
+quotient: max MC deviation 0.445%; overlap {'L': 0.0, 'M': 21.0, 'Q': 100.0, 'S': 0.0}; adequacy {'L': 11.5, 'M': 67.0, 'Q': 100.0, 'S': 11.5}
+power2: max MC deviation 0.037%; overlap {'L': 100.0, 'M': 100.0, 'Q': 0.0, 'S': 0.0}; adequacy {'L': 100.0, 'M': 100.0, 'Q': 0.0, 'S': 0.0}
+sum: max MC deviation 0.258%; overlap {'L': 6.5, 'M': 48.5, 'Q': 0.0, 'S': 0.0}; adequacy {'L': 41.0, 'M': 80.5, 'Q': 1.5, 'S': 0.0}
+composite: max MC deviation 0.999%; overlap {'L': 0.0, 'M': 20.0, 'Q': 4.0, 'S': 26.0}; adequacy {'L': 1.5, 'M': 65.5, 'Q': 21.0, 'S': 67.0}
+
+TABLE 2 | Exploratory pilot, saved aggregates
+gpt-5.4-mini-2026-03-17 | n=80 | valid=70.0% | strict adequate=53.8% | unit-aware adequate=78.8% | median ratio=0.990
+gpt-5.4-2026-03-05 | n=80 | valid=98.8% | strict adequate=85.0% | unit-aware adequate=86.2% | median ratio=0.999
+Recovered by accepting the requested unit: 25
+Additional adequate responses: 21
+gpt-5.4-mini-2026-03-17 labels {'gum': 31, 'invalid': 24, 'largest_only': 7, 'other': 17, 'rel_quadrature_no_exponent': 1} ratio quantiles {'p10': 0.7579956189958408, 'p25': 0.8516125659198492, 'p50': 0.9904654736078649, 'p75': 1.0010004839792308, 'p90': 1.114282290067726}
+gpt-5.4-2026-03-05 labels {'gum': 60, 'invalid': 1, 'largest_only': 3, 'linear_sum': 2, 'other': 8, 'rel_linear_no_exponent': 1, 'rel_quadrature_no_exponent': 5} ratio quantiles {'p10': 0.8033790655837736, 'p25': 0.983367448450319, 'p50': 0.9990748252483943, 'p75': 1.004605755784878, 'p90': 1.1521332973126877}
+
+Saved pilot bootstrap intervals in percentage points
+Strict | pooled: full minus mini: 31.25 [21.25, 41.25]
+Unit-aware | pooled: full minus mini: 7.50 [-1.25, 17.50]
+Reduction in pooled gap | strict minus unit-aware: 23.75 [18.75, 30.00]
+
+OPTIONAL EXTENSIONS | Offline verification
+Verified: 10 rule-comparison rows and five balanced MC checks.
+Cylinder volume: 200 tasks, max MC deviation 0.269%.
+Parser cases passed: 12/12.

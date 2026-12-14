@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "upropbench"
+version = "1.0.0rc1"
+description = "Synthetic tasks and scoring for uncertainty propagation"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy==2.0.2"]
+
+[project.scripts]
+upropbench = "upropbench_cli:main"
+
+[tool.setuptools]
+py-modules = ["prop_lib", "extensions", "upropbench_cli"]

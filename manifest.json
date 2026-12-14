@@ -1,0 +1,20 @@
+{
+  "generator_source_sha256": "1a571d7af9b1b481689abd889bb7382572d56d862981a23760fa8bcb6964c33e",
+  "release_scorer_sha256": "a58c02c08d1dbf9c44e36296f1924fc88a0888316ed2537ea18a5efc04ba5cb0",
+  "splits": {
+    "benchmark": {
+      "file": "data/benchmark_tasks.jsonl",
+      "seed": 0,
+      "task_count": 150,
+      "tasks_per_family": 30,
+      "sha256": "ab16bc0fe636a476609d56e67e4f9c2ebd69290ba040022c35c1a875ecdb06e6"
+    },
+    "development": {
+      "file": "data/development_tasks.jsonl",
+      "seed": 2027,
+      "task_count": 150,
+      "tasks_per_family": 30,
+      "sha256": "53482a0f9a6ff398af95193ba6c6414c2fc18c906bd8233ace013bce8b27487e"
+    }
+  }
+}

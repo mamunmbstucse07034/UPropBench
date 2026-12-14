@@ -1,0 +1,33 @@
+name: Verify UPropBench
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+
+      - name: Install package
+        run: python -m pip install .
+
+      - name: Verify scorer and experiments
+        run: |
+          upropbench --selftest
+          python verify.py
+          python verify_extensions.py
+
+      - name: Reproduce frozen datasets
+        run: |
+          export_dir="$(mktemp -d)"
+          upropbench --export "$export_dir/benchmark.jsonl" --seed 0 --per-family 30
+          upropbench --export "$export_dir/development.jsonl" --seed 2027 --per-family 30
+          cmp "$export_dir/benchmark.jsonl" data/benchmark_tasks.jsonl
+          cmp "$export_dir/development.jsonl" data/development_tasks.jsonl

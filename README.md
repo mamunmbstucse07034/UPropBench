@@ -76,3 +76,7 @@ upropbench --selftest
 ```
 
 See the [PyPI release](https://pypi.org/project/upropbench/1.0.0/), [governance guide](GOVERNANCE.md), and [contribution guide](CONTRIBUTING.md).
+
+## Benchmark results
+
+[Frozen v1.0 benchmark leaderboard](LEADERBOARD.md)

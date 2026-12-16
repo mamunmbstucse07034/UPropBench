@@ -4,11 +4,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "upropbench"
-version = "1.0.0"
+version = "1.0.1"
 description = "Synthetic tasks and scoring for uncertainty propagation"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = ["numpy==2.0.2"]
+
+[project.urls]
+Homepage = "https://github.com/mamunmbstucse07034/UPropBench"
+Repository = "https://github.com/mamunmbstucse07034/UPropBench"
+Archive = "https://doi.org/10.5281/zenodo.25279287"
 
 [project.scripts]
 upropbench = "upropbench_cli:main"

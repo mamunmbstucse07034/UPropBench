@@ -60,7 +60,11 @@ From the repository root, run `python -m pip install .`, then
 The workflow in `.github/workflows/verify.yml` also compares fresh CLI
 exports with the frozen task files on Python 3.9.
 
-Code and data license decisions are pending author review.
+Code and data The code is released under the [MIT License](LICENSE). The task sets and authored prompts are released under [CC BY 4.0](LICENSE-DATA.md).
+
+## Binder demo
+
+[Open the UPropBench demo in Binder](https://mybinder.org/v2/gh/mamunmbstucse07034/UPropBench/main?urlpath=lab/tree/demo.ipynb). Run the notebook to score the frozen worked example.
 
 ## Colab demo
 
@@ -71,11 +75,11 @@ Code and data license decisions are pending author review.
 Install the published package and run its self-test:
 
 ```bash
-python -m pip install upropbench==1.0.0
+python -m pip install upropbench==1.0.1
 upropbench --selftest
 ```
 
-See the [PyPI release](https://pypi.org/project/upropbench/1.0.0/), [governance guide](GOVERNANCE.md), and [contribution guide](CONTRIBUTING.md).
+See the [PyPI release](https://pypi.org/project/upropbench/1.0.1/), [governance guide](GOVERNANCE.md), and [contribution guide](CONTRIBUTING.md).
 
 ## Benchmark results
 

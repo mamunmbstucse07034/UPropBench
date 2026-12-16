@@ -1,0 +1,134 @@
+{
+  "run_id": "ff4752fd86a9361ee5552600648b3dd35abcf863496d6800b2e85e1085713622",
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 2026,
+  "bootstrap_unit": "task within formula family",
+  "H1_to_H4": {
+    "H1": {
+      "p_raw": 0.00029997000299970003,
+      "by_model_family": {
+        "model_a": {
+          "sum": {
+            "estimate": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "threshold": 0.8,
+            "p_raw": 9.999000099990002e-05,
+            "bootstrap_valid": 10000
+          },
+          "product": {
+            "estimate": 0.8666666666666667,
+            "ci": [
+              0.7666666666666667,
+              0.9833333333333334
+            ],
+            "threshold": 0.8,
+            "p_raw": 0.15528447155284472,
+            "bootstrap_valid": 10000
+          }
+        },
+        "model_b": {
+          "sum": {
+            "estimate": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "threshold": 0.8,
+            "p_raw": 9.999000099990002e-05,
+            "bootstrap_valid": 10000
+          },
+          "product": {
+            "estimate": 0.9166666666666666,
+            "ci": [
+              0.85,
+              0.9833333333333333
+            ],
+            "threshold": 0.8,
+            "p_raw": 9.999000099990002e-05,
+            "bootstrap_valid": 10000
+          }
+        },
+        "open_weight": {
+          "sum": {
+            "estimate": 0.9833333333333333,
+            "ci": [
+              0.9666666666666666,
+              1.0166666666666666
+            ],
+            "threshold": 0.8,
+            "p_raw": 9.999000099990002e-05,
+            "bootstrap_valid": 10000
+          },
+          "product": {
+            "estimate": 0.2833333333333333,
+            "ci": [
+              0.14999999999999997,
+              0.4
+            ],
+            "threshold": 0.8,
+            "p_raw": 1.0,
+            "bootstrap_valid": 10000
+          }
+        }
+      },
+      "p_holm": 0.0008999100089991002,
+      "supported": true
+    },
+    "H2": {
+      "estimate": 0.3888888888888889,
+      "ci": [
+        0.29444444444444445,
+        0.48333333333333334
+      ],
+      "threshold": 0.2,
+      "p_raw": 9.999000099990002e-05,
+      "bootstrap_valid": 10000,
+      "p_holm": 0.00039996000399960006,
+      "supported": true
+    },
+    "H3": {
+      "estimate": 0.24028268551236748,
+      "ci": [
+        0.17984005229312333,
+        0.2971136894634096
+      ],
+      "threshold": 0.6,
+      "p_raw": 1.0,
+      "bootstrap_valid": 10000,
+      "p_holm": 1.0,
+      "supported": false
+    },
+    "H4": {
+      "estimate": 0.05333333333333334,
+      "ci": [
+        0.01777777777777778,
+        0.0888888888888889
+      ],
+      "threshold": 0.1,
+      "p_raw": 0.996000399960004,
+      "bootstrap_valid": 10000,
+      "p_holm": 1.0,
+      "supported": false
+    }
+  },
+  "H5": {
+    "estimate": 0.6526497273238611,
+    "ci": [
+      0.597179153520812,
+      0.7111902147406977
+    ],
+    "threshold": -0.1,
+    "p_raw": 1.0,
+    "bootstrap_valid": 10000,
+    "equivalent": false,
+    "margin": [
+      -0.1,
+      0.1
+    ],
+    "value_correct_n": 794,
+    "value_incorrect_n": 103
+  }
+}

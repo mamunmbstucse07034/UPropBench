@@ -1,0 +1,730 @@
+{
+  "run_id": "ff4752fd86a9361ee5552600648b3dd35abcf863496d6800b2e85e1085713622",
+  "by_model_prompt": [
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "method",
+      "family": "all",
+      "n": 150,
+      "strict_valid_n": 110,
+      "format_aware_invalid_n": 2,
+      "format_aware_adequate_n": 120,
+      "median_ratio": 0.999938932246436,
+      "label_counts": {
+        "gum": 91,
+        "largest_only": 5,
+        "other": 42,
+        "linear_sum": 5,
+        "invalid": 2,
+        "rel_quadrature_no_exponent": 4,
+        "rel_linear_no_exponent": 1
+      },
+      "parse_status_counts": {
+        "plain": 110,
+        "trailing_unit": 38,
+        "invalid_json": 1,
+        "invalid_format": 1
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "neutral",
+      "family": "all",
+      "n": 150,
+      "strict_valid_n": 99,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 115,
+      "median_ratio": 1.0003387256433642,
+      "label_counts": {
+        "gum": 89,
+        "largest_only": 8,
+        "other": 43,
+        "linear_sum": 6,
+        "rel_quadrature_no_exponent": 4
+      },
+      "parse_status_counts": {
+        "plain": 99,
+        "trailing_unit": 51
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "method",
+      "family": "all",
+      "n": 150,
+      "strict_valid_n": 150,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 139,
+      "median_ratio": 1.000144414637178,
+      "label_counts": {
+        "gum": 123,
+        "other": 17,
+        "linear_sum": 2,
+        "largest_only": 2,
+        "rel_quadrature_no_exponent": 6
+      },
+      "parse_status_counts": {
+        "plain": 150
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "neutral",
+      "family": "all",
+      "n": 150,
+      "strict_valid_n": 145,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 124,
+      "median_ratio": 0.9999981836248327,
+      "label_counts": {
+        "gum": 110,
+        "linear_sum": 9,
+        "other": 17,
+        "largest_only": 4,
+        "rel_quadrature_no_exponent": 9,
+        "rel_linear_no_exponent": 1
+      },
+      "parse_status_counts": {
+        "plain": 145,
+        "trailing_unit": 5
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "method",
+      "family": "all",
+      "n": 150,
+      "strict_valid_n": 149,
+      "format_aware_invalid_n": 1,
+      "format_aware_adequate_n": 60,
+      "median_ratio": 0.9575175804338617,
+      "label_counts": {
+        "other": 97,
+        "largest_only": 8,
+        "invalid": 1,
+        "gum": 31,
+        "linear_sum": 5,
+        "rel_quadrature_no_exponent": 5,
+        "rel_linear_no_exponent": 3
+      },
+      "parse_status_counts": {
+        "plain": 149,
+        "invalid_format": 1
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "neutral",
+      "family": "all",
+      "n": 150,
+      "strict_valid_n": 150,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 56,
+      "median_ratio": 0.9726195446059999,
+      "label_counts": {
+        "largest_only": 8,
+        "other": 94,
+        "gum": 37,
+        "linear_sum": 3,
+        "rel_quadrature_no_exponent": 6,
+        "rel_linear_no_exponent": 2
+      },
+      "parse_status_counts": {
+        "plain": 150
+      }
+    }
+  ],
+  "by_model_prompt_family": [
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "method",
+      "family": "composite",
+      "n": 30,
+      "strict_valid_n": 23,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 9,
+      "median_ratio": 1.0731799365402732,
+      "label_counts": {
+        "other": 19,
+        "linear_sum": 1,
+        "gum": 5,
+        "rel_quadrature_no_exponent": 3,
+        "rel_linear_no_exponent": 1,
+        "largest_only": 1
+      },
+      "parse_status_counts": {
+        "trailing_unit": 7,
+        "plain": 23
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "method",
+      "family": "power2",
+      "n": 30,
+      "strict_valid_n": 28,
+      "format_aware_invalid_n": 2,
+      "format_aware_adequate_n": 27,
+      "median_ratio": 0.9994664751116287,
+      "label_counts": {
+        "gum": 27,
+        "invalid": 2,
+        "rel_quadrature_no_exponent": 1
+      },
+      "parse_status_counts": {
+        "plain": 28,
+        "invalid_json": 1,
+        "invalid_format": 1
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "method",
+      "family": "product",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 27,
+      "median_ratio": 0.9480372402548758,
+      "label_counts": {
+        "gum": 14,
+        "largest_only": 1,
+        "other": 14,
+        "linear_sum": 1
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "method",
+      "family": "quotient",
+      "n": 30,
+      "strict_valid_n": 28,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 27,
+      "median_ratio": 1.0271632506026223,
+      "label_counts": {
+        "other": 9,
+        "gum": 15,
+        "linear_sum": 3,
+        "largest_only": 3
+      },
+      "parse_status_counts": {
+        "plain": 28,
+        "trailing_unit": 2
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "method",
+      "family": "sum",
+      "n": 30,
+      "strict_valid_n": 1,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 1.001529967306929,
+      "label_counts": {
+        "gum": 30
+      },
+      "parse_status_counts": {
+        "trailing_unit": 29,
+        "plain": 1
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "neutral",
+      "family": "composite",
+      "n": 30,
+      "strict_valid_n": 19,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 7,
+      "median_ratio": 1.2400562578900718,
+      "label_counts": {
+        "other": 24,
+        "rel_quadrature_no_exponent": 4,
+        "gum": 1,
+        "largest_only": 1
+      },
+      "parse_status_counts": {
+        "plain": 19,
+        "trailing_unit": 11
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "neutral",
+      "family": "power2",
+      "n": 30,
+      "strict_valid_n": 29,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 0.999581020374523,
+      "label_counts": {
+        "gum": 30
+      },
+      "parse_status_counts": {
+        "plain": 29,
+        "trailing_unit": 1
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "neutral",
+      "family": "product",
+      "n": 30,
+      "strict_valid_n": 23,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 25,
+      "median_ratio": 0.9845026747904135,
+      "label_counts": {
+        "gum": 15,
+        "largest_only": 4,
+        "other": 10,
+        "linear_sum": 1
+      },
+      "parse_status_counts": {
+        "plain": 23,
+        "trailing_unit": 7
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "neutral",
+      "family": "quotient",
+      "n": 30,
+      "strict_valid_n": 26,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 23,
+      "median_ratio": 1.043423001175924,
+      "label_counts": {
+        "gum": 13,
+        "largest_only": 3,
+        "other": 9,
+        "linear_sum": 5
+      },
+      "parse_status_counts": {
+        "plain": 26,
+        "trailing_unit": 4
+      }
+    },
+    {
+      "model_slot": "model_a",
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "prompt": "neutral",
+      "family": "sum",
+      "n": 30,
+      "strict_valid_n": 2,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 1.0016895250221396,
+      "label_counts": {
+        "gum": 30
+      },
+      "parse_status_counts": {
+        "trailing_unit": 28,
+        "plain": 2
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "method",
+      "family": "composite",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 21,
+      "median_ratio": 0.9985908207021241,
+      "label_counts": {
+        "gum": 14,
+        "other": 9,
+        "rel_quadrature_no_exponent": 6,
+        "largest_only": 1
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "method",
+      "family": "power2",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 0.9998546880026477,
+      "label_counts": {
+        "gum": 30
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "method",
+      "family": "product",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 1.0019541104396126,
+      "label_counts": {
+        "gum": 28,
+        "other": 2
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "method",
+      "family": "quotient",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 28,
+      "median_ratio": 1.006081669214589,
+      "label_counts": {
+        "gum": 21,
+        "linear_sum": 2,
+        "largest_only": 1,
+        "other": 6
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "method",
+      "family": "sum",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 1.001529967306929,
+      "label_counts": {
+        "gum": 30
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "neutral",
+      "family": "composite",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 14,
+      "median_ratio": 0.8748808970968045,
+      "label_counts": {
+        "other": 9,
+        "rel_quadrature_no_exponent": 9,
+        "gum": 9,
+        "largest_only": 2,
+        "rel_linear_no_exponent": 1
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "neutral",
+      "family": "power2",
+      "n": 30,
+      "strict_valid_n": 29,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 0.999784177445987,
+      "label_counts": {
+        "gum": 30
+      },
+      "parse_status_counts": {
+        "plain": 29,
+        "trailing_unit": 1
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "neutral",
+      "family": "product",
+      "n": 30,
+      "strict_valid_n": 28,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 25,
+      "median_ratio": 1.0030492205841948,
+      "label_counts": {
+        "gum": 25,
+        "linear_sum": 5
+      },
+      "parse_status_counts": {
+        "plain": 28,
+        "trailing_unit": 2
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "neutral",
+      "family": "quotient",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 25,
+      "median_ratio": 1.0210199660287822,
+      "label_counts": {
+        "other": 8,
+        "largest_only": 2,
+        "gum": 16,
+        "linear_sum": 4
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "model_b",
+      "model_id": "gpt-5.4-2026-03-05",
+      "prompt": "neutral",
+      "family": "sum",
+      "n": 30,
+      "strict_valid_n": 28,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 1.0020343942949879,
+      "label_counts": {
+        "gum": 30
+      },
+      "parse_status_counts": {
+        "plain": 28,
+        "trailing_unit": 2
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "method",
+      "family": "composite",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 3,
+      "median_ratio": 3.869553940817431,
+      "label_counts": {
+        "other": 26,
+        "rel_quadrature_no_exponent": 1,
+        "rel_linear_no_exponent": 3
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "method",
+      "family": "power2",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 5,
+      "median_ratio": 0.5733989107609831,
+      "label_counts": {
+        "other": 24,
+        "gum": 2,
+        "rel_quadrature_no_exponent": 4
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "method",
+      "family": "product",
+      "n": 30,
+      "strict_valid_n": 29,
+      "format_aware_invalid_n": 1,
+      "format_aware_adequate_n": 10,
+      "median_ratio": 0.5202279985603977,
+      "label_counts": {
+        "other": 24,
+        "largest_only": 3,
+        "invalid": 1,
+        "gum": 2
+      },
+      "parse_status_counts": {
+        "plain": 29,
+        "invalid_format": 1
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "method",
+      "family": "quotient",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 13,
+      "median_ratio": 0.8751578476705033,
+      "label_counts": {
+        "largest_only": 4,
+        "other": 21,
+        "gum": 4,
+        "linear_sum": 1
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "method",
+      "family": "sum",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 29,
+      "median_ratio": 0.9988161222620464,
+      "label_counts": {
+        "gum": 23,
+        "other": 2,
+        "linear_sum": 4,
+        "largest_only": 1
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "neutral",
+      "family": "composite",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 0,
+      "median_ratio": 7.512901855346218,
+      "label_counts": {
+        "other": 28,
+        "rel_linear_no_exponent": 2
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "neutral",
+      "family": "power2",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 7,
+      "median_ratio": 0.5773287956174478,
+      "label_counts": {
+        "other": 19,
+        "rel_quadrature_no_exponent": 6,
+        "gum": 5
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "neutral",
+      "family": "product",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 7,
+      "median_ratio": 0.7072598943823372,
+      "label_counts": {
+        "largest_only": 3,
+        "other": 25,
+        "gum": 2
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "neutral",
+      "family": "quotient",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 12,
+      "median_ratio": 0.9382711400597754,
+      "label_counts": {
+        "other": 19,
+        "linear_sum": 1,
+        "gum": 6,
+        "largest_only": 4
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    },
+    {
+      "model_slot": "open_weight",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt": "neutral",
+      "family": "sum",
+      "n": 30,
+      "strict_valid_n": 30,
+      "format_aware_invalid_n": 0,
+      "format_aware_adequate_n": 30,
+      "median_ratio": 0.990131353791676,
+      "label_counts": {
+        "gum": 24,
+        "linear_sum": 2,
+        "other": 3,
+        "largest_only": 1
+      },
+      "parse_status_counts": {
+        "plain": 30
+      }
+    }
+  ]
+}

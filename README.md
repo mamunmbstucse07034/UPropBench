@@ -61,3 +61,18 @@ The workflow in `.github/workflows/verify.yml` also compares fresh CLI
 exports with the frozen task files on Python 3.9.
 
 Code and data license decisions are pending author review.
+
+## Colab demo
+
+[Open the UPropBench demo in Colab](https://colab.research.google.com/github/mamunmbstucse07034/UPropBench/blob/main/demo_colab.ipynb). Choose **Runtime → Run all** to score the frozen worked example.
+
+## PyPI installation and project maintenance
+
+Install the published package and run its self-test:
+
+```bash
+python -m pip install upropbench==1.0.0
+upropbench --selftest
+```
+
+See the [PyPI release](https://pypi.org/project/upropbench/1.0.0/), [governance guide](GOVERNANCE.md), and [contribution guide](CONTRIBUTING.md).
